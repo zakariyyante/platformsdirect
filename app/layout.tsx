@@ -1,15 +1,17 @@
-import type { Metadata } from "next";
-import { Inter } from "next/font/google"
+import type { Metadata, Viewport } from "next";
+import { Source_Sans_3 } from "next/font/google"
 import "./globals.css";
 import { Analytics } from "@vercel/analytics/next";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import AgeGate from "@/components/AgeGate";
+import AffiliateDisclosure from "@/components/AffiliateDisclosure";
 
-const inter = Inter({ subsets: ["latin"], display: 'swap' });
+const sourceSans = Source_Sans_3({ subsets: ["latin"], display: 'swap' });
 
 export const metadata: Metadata = {
-  title: "PlatformsElite - Le Guide des Meilleures Plateformes en France",
-  description: "Découvrez les meilleurs sites de plateformes en France. Revues d'experts, bonus exclusifs et guides complets pour 2026.",
+  title: "Classement des Plateformes de Jeux en Ligne | Plateforme Nevix",
+  description: "Plateforme Nevix compare les plateformes de jeux en ligne chez des opérateurs agréés par l'ANJ. Note sur 10. 18+.",
   icons: {
     icon: [
       { url: "/favicon.svg", type: "image/svg+xml" },
@@ -19,17 +21,23 @@ export const metadata: Metadata = {
   },
 };
 
+export const viewport: Viewport = {
+  themeColor: "#071614",
+};
+
 export default function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="fr" className="scroll-smooth">
-      <body className={`${inter.className} antialiased selection:bg-primary selection:text-white`}>
+    <html lang="fr" className="scroll-smooth h-full">
+      <body className={`${sourceSans.className} flex min-h-full flex-col antialiased selection:bg-primary selection:text-primary-foreground`}>
+        <AffiliateDisclosure />
         <Header />
-        <main>{children}</main>
+        <main id="main" className="flex-1">{children}</main>
         <Footer />
+        <AgeGate />
         <Analytics />
       </body>
     </html>

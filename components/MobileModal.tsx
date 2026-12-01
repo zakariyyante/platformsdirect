@@ -37,15 +37,15 @@ export default function MobileModal({ gclid }: MobileModalProps) {
     >
       <div className="min-h-screen flex flex-col spotlight-bg">
         {/* Modal Header */}
-        <div className="sticky top-0 z-[110] bg-[#060b16]/80 backdrop-blur-xl border-b border-white/5 px-4 py-3 flex items-center justify-between">
-          <div className="relative w-32 h-8">
+        <div className="sticky top-0 z-[110] bg-harbor/80 backdrop-blur-xl border-b border-white/5 px-4 py-3 flex items-center justify-between">
+          <div className="relative w-[92px] h-8">
             <Image 
-              src="/logo.png" 
-              alt="Logo" 
+              src="/logoelvin.png" 
+              alt="Plateforme Nevix" 
               fill 
-              className="object-contain" 
+              className="object-contain object-left" 
               priority
-              sizes="128px"
+              sizes="92px"
             />
           </div>
           
@@ -69,7 +69,7 @@ export default function MobileModal({ gclid }: MobileModalProps) {
               </span>
             </div>
             <h2 id="modal-title" className="text-2xl font-black mb-2 uppercase tracking-tight leading-tight">
-              LES MEILLEURES <span className="gold-text">OFFRES DU JOUR</span>
+              LES MEILLEURES <span className="text-primary">OFFRES DU JOUR</span>
             </h2>
             <p className="text-white/40 text-[11px] max-w-sm mx-auto font-medium mb-3 leading-relaxed">
               Nouvelles offres, retraits rapides et meilleures plateformes sélectionnées pour vous, avec des bonus exclusifs optimisés pour votre smartphone.
@@ -118,20 +118,23 @@ export default function MobileModal({ gclid }: MobileModalProps) {
 
             {/* Compliance in Modal */}
             <div className="p-8 rounded-3xl bg-white/[0.02] border border-white/5 text-center">
-              <div className="flex justify-center gap-4 mb-6">
+              <div className="flex items-center justify-center gap-4 mb-6">
                 <div className="w-8 h-8 relative opacity-30 grayscale">
                   <Image src="/icons/18plus.svg" alt="18+" fill className="object-contain" />
                 </div>
-                <div className="w-20 h-8 relative opacity-30 grayscale">
-                  <Image src="/anj.png" alt="ANJ" fill className="object-contain" />
-                </div>
-                <div className="w-20 h-8 relative opacity-30 grayscale">
-                  <Image src="/gambleaware.png" alt="Responsabilité" fill className="object-contain" />
-                </div>
+                <a href="https://anj.fr/" target="_blank" rel="noopener noreferrer" className="w-10 h-8 relative opacity-30 grayscale hover:opacity-70 hover:grayscale-0 transition-all">
+                  <Image src="/anj.webp" alt="ANJ" fill className="object-contain" />
+                </a>
+                <a href="https://www.evalujeu.fr/" target="_blank" rel="noopener noreferrer" className="w-24 h-6 relative opacity-30 grayscale hover:opacity-70 hover:grayscale-0 transition-all">
+                  <Image src="/evalujeu.png" alt="Evalujeu" fill className="object-contain" />
+                </a>
               </div>
               <p className="text-[10px] text-white/30 leading-relaxed font-bold uppercase tracking-widest">
                 L&apos;utilisation doit rester un plaisir. <br />
-                Appelez le 09 74 75 13 13 pour de l&apos;aide.
+                Appelez le 09 74 75 13 13 pour de l&apos;aide.{' '}
+                <a href="https://www.joueurs-info-service.fr/" target="_blank" rel="noopener noreferrer" className="underline normal-case font-normal tracking-normal">
+                  joueurs-info-service.fr
+                </a>
               </p>
             </div>
           </div>
@@ -140,7 +143,7 @@ export default function MobileModal({ gclid }: MobileModalProps) {
         {/* Modal Footer */}
         <div className="bg-black/40 p-6 border-t border-white/5 text-center">
           <div className="text-[8px] text-white/10 uppercase tracking-[0.4em] font-black">
-            © 2026 PLATFORMSELITE.COM
+            © 2026 PLATEFORMENEVIX.COM
           </div>
         </div>
       </div>

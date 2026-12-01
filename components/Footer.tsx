@@ -5,72 +5,60 @@ export default function Footer() {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="bg-[#04070d] py-24 border-t border-white/5">
-      <div className="container mx-auto px-4">
-        <div className="flex flex-col items-center mb-20">
-          {/* Logo */}
-          <Link href="/" className="mb-12">
-            <div className="relative w-64 h-16">
-              <Image 
-                src="/logo.png" 
-                alt="PlatformsElite" 
-                fill 
-                className="object-contain grayscale opacity-50 hover:grayscale-0 hover:opacity-100 transition-all duration-500"
-              />
-            </div>
-          </Link>
-
-          <div className="grid grid-cols-1 md:grid-cols-4 gap-12 w-full max-w-6xl text-center md:text-left">
-            <div className="md:col-span-1">
-              <h4 className="text-white font-black uppercase tracking-[0.2em] mb-8 text-xs">Navigation</h4>
-              <ul className="space-y-4 text-[11px] font-bold uppercase tracking-widest text-white/60">
-                <li><Link href="/" className="hover:text-primary transition-colors">Accueil</Link></li>
-                <li><Link href="#brands" className="hover:text-primary transition-colors">Marques</Link></li>
-                <li><Link href="#guide" className="hover:text-primary transition-colors">Guide</Link></li>
-                <li><Link href="#about" className="hover:text-primary transition-colors">À Propos</Link></li>
-              </ul>
-            </div>
-            <div className="md:col-span-1">
-              <h4 className="text-white font-black uppercase tracking-[0.2em] mb-8 text-xs">Légal</h4>
-              <ul className="space-y-4 text-[11px] font-bold uppercase tracking-widest text-white/60">
-                <li><Link href="/privacy" className="hover:text-primary transition-colors">Confidentialité</Link></li>
-                <li><Link href="/terms" className="hover:text-primary transition-colors">Conditions</Link></li>
-                <li><Link href="/cookies" className="hover:text-primary transition-colors">Cookies</Link></li>
-              </ul>
-            </div>
-            <div className="md:col-span-2">
-              <h4 className="text-white font-black uppercase tracking-[0.2em] mb-8 text-xs">Divulgation d&apos;Affiliation</h4>
-              <p className="text-[11px] text-white/50 leading-relaxed font-medium uppercase tracking-wider mb-4">
-                PlatformsElite est une plateforme de comparaison indépendante. Nous recevons des commissions de la part des marques présentées sur ce site. Ces commissions peuvent influencer le positionnement des marques, mais n&apos;affectent pas l&apos;impartialité de nos avis basés sur des tests réels.
-              </p>
-              <div className="flex items-center gap-2 text-[10px] text-primary font-black uppercase tracking-widest">
-                <span className="w-1.5 h-1.5 rounded-full bg-primary" />
-                Contenu Publicitaire
-              </div>
-            </div>
-          </div>
+    <footer className="border-t border-white/10 bg-harbor text-harbor-ink">
+      <div className="mx-auto max-w-5xl px-4 py-10 sm:px-6">
+        <div className="relative w-[132px] h-11">
+          <Image
+            src="/logoelvin.png"
+            alt="Plateforme Nevix"
+            fill
+            className="object-contain object-left"
+            sizes="132px"
+          />
         </div>
 
-        <div className="flex flex-col items-center pt-12 border-t border-white/5">
-          <div className="flex flex-wrap justify-center gap-10 mb-10 opacity-30 grayscale hover:grayscale-0 hover:opacity-100 transition-all duration-700">
-            <div className="relative w-10 h-10">
-              <Image src="/icons/18plus.svg" alt="18+" fill className="object-contain" />
-            </div>
-            <div className="relative w-24 h-10">
-              <Image src="/anj.png" alt="ANJ" fill className="object-contain" />
-            </div>
-            <div className="relative w-24 h-10">
-              <Image src="/gambleaware.png" alt="Responsabilité" fill className="object-contain" />
-            </div>
-            <div className="relative w-24 h-10">
-              <Image src="/joueurs-info-service.png" alt="Info Service" fill className="object-contain" />
-            </div>
+        <nav aria-label="Pied de page" className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-sm font-semibold">
+          <Link href="/#selection" className="hover:text-primary transition-colors">Classement</Link>
+          <Link href="/#lecture" className="hover:text-primary transition-colors">Lecture</Link>
+          <Link href="/#faq" className="hover:text-primary transition-colors">FAQ</Link>
+          <Link href="/privacy" className="hover:text-primary transition-colors">Confidentialité</Link>
+          <Link href="/terms" className="hover:text-primary transition-colors">Conditions</Link>
+          <Link href="/cookies" className="hover:text-primary transition-colors">Cookies</Link>
+        </nav>
+
+        <p className="mt-6 max-w-2xl text-xs leading-relaxed text-harbor-muted">
+          Plateforme Nevix compare des plateformes de jeux en ligne. Une plateforme jeux en ligne de ce classement renvoie vers un opérateur agréé par l&apos;ANJ. Nous pouvons percevoir une commission de la part des opérateurs présentés ; cela n&apos;influence pas nos évaluations.
+        </p>
+
+        <p className="mt-3 text-xs text-harbor-muted">
+          Joueurs Info Service : <span className="font-semibold text-harbor-ink">09 74 75 13 13</span> — appel non surtaxé.{' '}
+          <a className="underline" href="https://www.joueurs-info-service.fr/" target="_blank" rel="noopener noreferrer">
+            joueurs-info-service.fr
+          </a>
+        </p>
+
+        <div className="mt-8 flex flex-wrap items-center gap-8 opacity-60 grayscale hover:grayscale-0 hover:opacity-100 transition-all duration-700">
+          <div className="relative w-8 h-8">
+            <Image src="/icons/18plus.svg" alt="18+" fill className="object-contain" sizes="32px" />
           </div>
-          
-          <div className="text-[9px] text-white/20 uppercase tracking-[0.4em] font-black">
-            © {currentYear} PLATFORMSELITE.COM • TOUS DROITS RÉSERVÉS
-          </div>
+          <a href="https://anj.fr/" target="_blank" rel="noopener noreferrer" className="relative w-12 h-9">
+            <Image src="/anj.webp" alt="ANJ — Autorité Nationale des Jeux" fill className="object-contain" sizes="48px" />
+          </a>
+          <a href="https://www.evalujeu.fr/" target="_blank" rel="noopener noreferrer" className="relative w-32 h-8">
+            <Image src="/evalujeu.png" alt="Evalujeu" fill className="object-contain" sizes="128px" />
+          </a>
+          <a href="https://www.joueurs-info-service.fr/" target="_blank" rel="noopener noreferrer" className="relative w-40 h-8">
+            <Image src="/joueurs-info-service.png" alt="Joueurs Info Service" fill className="object-contain" sizes="160px" />
+          </a>
         </div>
+
+        <p className="mt-6 text-xs font-semibold uppercase tracking-widest text-harbor-ink">18+ Interdit aux mineurs</p>
+
+        <p className="mt-6 max-w-2xl text-[11px] leading-relaxed text-harbor-muted">
+          Tous les liens sortants de ce site mènent exclusivement à des opérateurs agréés et autorisés par l&apos;ANJ en France. Les jeux d&apos;argent sont interdits aux mineurs — site réservé aux personnes majeures (18+). Ce site est un comparateur indépendant et ne référence que des opérateurs agréés par l&apos;ANJ.
+        </p>
+
+        <p className="mt-6 text-xs text-harbor-muted">© {currentYear} plateformenevix.com</p>
       </div>
     </footer>
   );

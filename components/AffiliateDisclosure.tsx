@@ -1,18 +1,13 @@
 export default function AffiliateDisclosure() {
   return (
-    <div className="bg-[#060b16] border-b border-white/5 py-3">
-      <div className="container mx-auto px-4">
-        <div className="flex items-center justify-center gap-2 text-[9px] uppercase tracking-[0.2em] text-white/30 font-black">
-          <div className="w-4 h-4 rounded-full bg-white/5 flex items-center justify-center border border-white/10">
-            <svg className="w-2 h-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={4} d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
-            </svg>
-          </div>
-          <span>
-            DIVULGATION PUBLICITAIRE : RESSOURCE GRATUITE FINANCÉE PAR DES COMMISSIONS
-          </span>
-        </div>
-      </div>
+    <div className="anj-warn sticky top-0 z-50 bg-warn px-4 py-2 text-center text-[11px] leading-snug text-warn-foreground">
+      <p>
+        « Les jeux d&apos;argent et de hasard peuvent être dangereux : pertes d&apos;argent, conflits familiaux, addiction… Retrouvez nos conseils sur{' '}
+        <a href="https://www.joueurs-info-service.fr/" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">
+          joueurs-info-service.fr
+        </a>{' '}
+        (09-74-75-13-13, appel non surtaxé). »
+      </p>
     </div>
   );
 }

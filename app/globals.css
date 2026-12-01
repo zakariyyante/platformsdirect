@@ -4,20 +4,37 @@
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-card-bg: var(--card-bg);
+  --color-card-foreground: var(--card-foreground);
   --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
   --color-accent: var(--accent);
+  --color-border: var(--border);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-harbor: var(--harbor);
+  --color-harbor-ink: var(--harbor-ink);
+  --color-harbor-muted: var(--harbor-muted);
+  --color-warn: var(--warn);
+  --color-warn-foreground: var(--warn-foreground);
   --color-gold: #e2b74b;
-  --color-navy-deep: #0b1322;
-  --color-blue-bright: #0a66ff;
-  --color-purple-bright: #7c3aed;
 }
 
 :root {
-  --background: #060b16;
-  --foreground: #ffffff;
-  --card-bg: #0b1322;
-  --primary: #0a66ff; /* Blue from the PlatformsElite ribbon logo */
-  --accent: #7c3aed;  /* Purple from the PlatformsElite ribbon logo */
+  --background: #0d0518;
+  --foreground: #f4f1fa;
+  --card-bg: #170a26;
+  --card-foreground: #f4f1fa;
+  --primary: #9b30f5; /* Violet from the Plateforme Nevix logo */
+  --primary-foreground: #ffffff;
+  --accent: #ff9005; /* Orange from the logo's orbital ring */
+  --border: #3d2459;
+  --muted: #241238;
+  --muted-foreground: #c9bcdc;
+  --harbor: #0a0414;
+  --harbor-ink: #f8f5fc;
+  --harbor-muted: #c9bcdc;
+  --warn: #f6e7c1;
+  --warn-foreground: #3a2e12;
 }
 
 @layer base {
@@ -28,7 +45,7 @@
 
 @layer utilities {
   .btn-gradient {
-    @apply bg-linear-to-r from-primary to-accent text-white hover:brightness-110 transition-all duration-300;
+    @apply bg-primary text-primary-foreground hover:brightness-110 transition-all duration-300;
   }
 
   .gold-text {
@@ -36,7 +53,7 @@
   }
 
   .purple-glow {
-    box-shadow: 0 0 30px rgba(10, 102, 255, 0.2);
+    box-shadow: 0 0 30px rgba(155, 48, 245, 0.25);
   }
 
   .gold-glow {
@@ -44,11 +61,11 @@
   }
 
   .spotlight-bg {
-    background: radial-gradient(circle at 50% -20%, rgba(10, 102, 255, 0.15) 0%, transparent 70%);
+    background: radial-gradient(circle at 50% -20%, rgba(155, 48, 245, 0.18) 0%, transparent 70%);
   }
 
   .platform-card-bg {
-    @apply bg-[#101a2c] border border-white/5 hover:border-primary/40 transition-all duration-500;
+    @apply bg-card-bg border border-border hover:border-primary/40 transition-all duration-500;
   }
 
   .gold-shimmer {
@@ -80,7 +97,7 @@
   }
 
   .podium-gradient {
-    background: linear-gradient(180deg, #101a2c 0%, #070c16 100%);
+    background: linear-gradient(180deg, #170a26 0%, #0d0518 100%);
   }
 }
 
